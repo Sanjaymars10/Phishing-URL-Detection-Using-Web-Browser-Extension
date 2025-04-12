@@ -1,0 +1,39 @@
+2025-04-12 09:51:34,984 - phishing_detector - WARNING - Model or TF-IDF file missing. Training baseline model.
+2025-04-12 09:51:34,984 - phishing_detector - INFO - Training baseline model...
+2025-04-12 09:51:35,366 - phishing_detector - INFO - Baseline model saved as phishing_detector_baseline_v20250412_095135_model.pkl
+2025-04-12 09:51:35,366 - phishing_detector - INFO - Model loaded successfully on startup
+2025-04-12 09:51:35,413 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.157.126:5000
+2025-04-12 09:51:35,416 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-12 09:51:38,481 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 09:51:38] "[33mGET / HTTP/1.1[0m" 404 -
+2025-04-12 09:51:38,531 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 09:51:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-04-12 09:51:57,380 - phishing_detector - INFO - URL already exists in Dataset/synthetic_phishing_gov_urls.csv
+2025-04-12 09:51:57,383 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 09:51:57] "POST /api/check HTTP/1.1" 200 -
+2025-04-12 10:04:16,495 - phishing_detector - WARNING - Model or TF-IDF file missing. Training baseline model.
+2025-04-12 10:04:16,497 - phishing_detector - INFO - Training baseline model...
+2025-04-12 10:04:16,921 - phishing_detector - INFO - Baseline model saved as phishing_detector_baseline_v20250412_100416_model.pkl
+2025-04-12 10:04:16,921 - phishing_detector - INFO - Model loaded successfully on startup
+2025-04-12 10:04:17,016 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.157.126:5000
+2025-04-12 10:04:17,016 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-12 10:04:20,220 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 10:04:20] "[33mGET / HTTP/1.1[0m" 404 -
+2025-04-12 10:04:20,260 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 10:04:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-04-12 10:04:40,739 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 10:04:40] "POST /api/check HTTP/1.1" 200 -
+2025-04-12 10:45:43,740 - phishing_detector - WARNING - Model or TF-IDF file missing. Training baseline model.
+2025-04-12 10:45:43,740 - phishing_detector - INFO - Training baseline model...
+2025-04-12 10:45:44,128 - phishing_detector - INFO - Baseline model saved as phishing_detector_baseline_v20250412_104544_model.pkl
+2025-04-12 10:45:44,129 - phishing_detector - INFO - Model loaded successfully on startup
+2025-04-12 10:45:44,160 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.235.126:5000
+2025-04-12 10:45:44,162 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-12 10:45:47,708 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 10:45:47] "[33mGET / HTTP/1.1[0m" 404 -
+2025-04-12 10:45:47,803 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 10:45:47] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-04-12 10:48:02,675 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 10:48:02] "POST /api/check HTTP/1.1" 200 -
+2025-04-12 10:48:16,987 - phishing_detector - INFO - URL already exists in Dataset/synthetic_phishing_gov_urls.csv
+2025-04-12 10:48:16,987 - werkzeug - INFO - 127.0.0.1 - - [12/Apr/2025 10:48:16] "POST /api/check HTTP/1.1" 200 -
